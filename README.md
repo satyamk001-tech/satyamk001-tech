@@ -1,16 +1,14 @@
-<!-- Full Header Layout with Cyberpunk Background -->
-<div align="center" style="background: linear-gradient(135deg, #3a0ca3, #000000, #4361ee); padding: 40px; border-radius: 12px; box-shadow: 0 0 25px #4cc9f0;">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="Developer icon"/> I'm Satyam Kumar</h1>
 
-<h1 align="center" style="color: #ffffff;">
-  Hey there! I'm <span style="color:#00eaff;">Satyam Kumar</span> 👋
-</h1>
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel art developer coding late at night" width="100%" />
+</p>
 
-<p align="center" style="color:#e2e2e2;">
-  <b>Turning complex problems into scalable systems & resilient code</b> ⚡  
+<p align="center">
+  <b>Turning complex problems into scalable systems &amp; resilient code</b> ⚡
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=00E7F7&center=true&vCenter=true&width=520&lines=Backend+Developer+%26+Systems+Coder+%F0%9F%92%BB;Java+%26+Spring+Boot+Engineer+%F0%9F%9A%80;Systems+Programming+%26+OS+Dev+%E2%9A%A1;Building+Eran+OS+From+Scratch+%F0%9F%9B%A0%EF%B8%8F;Distributed+Systems+%26+DevOps+%F0%9F%A7%A0" alt="Typing Animation"/>
 </p>
-</div>
 
 ---
 
@@ -54,17 +52,22 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=satyamk001-tech&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api?username=satyamk001-tech&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=satyamk001-tech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Satyam Kumar's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=satyamk001-tech&theme=tokyonight&hide_border=true" alt="Satyam Kumar's GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=satyamk001-tech&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satyamk001-tech&theme=tokyonight" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=satyamk001-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=satyamk001-tech&theme=tokyonight" alt="GitHub Summary Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satyamk001-tech&theme=tokyonight" width="90%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=satyamk001-tech&theme=tokyonight" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satyamk001-tech&theme=tokyonight" alt="Most Commit Language" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satyamk001-tech&theme=tokyonight" alt="Profile Details" width="90%"/>
 </p>
 
 ---
@@ -89,11 +92,12 @@
 
 | Project | Description | Tech Stack | Links |
 |:---|:---|:---|:---|
-| ⚡ **DataFlow** | Enterprise-grade real-time distributed data pipeline & analytics platform with MinIO S3 lake, Spark batch/streaming, Snowflake DWH, dbt star schema, pgvector RAG, and secure Text-to-SQL | Java 21, Spring Boot, Apache Spark, Kafka, Snowflake, dbt, React | 🔗 [GitHub](https://github.com/satyamk001-tech/realtime-data-pipeline) • 🟢 `Active` |
-| 🖥️ **Eran OS** | Custom AI-powered operating system built from scratch with a custom bootloader, kernel, memory management, process scheduling, and an integrated offline AI engine | C, x86 Assembly (NASM), Java, QEMU | 🔗 [GitHub](https://github.com/satyamk001-tech/Eran-OS) • 🚀 `Ongoing` |
-| 💬 **Samvaad** | WhatsApp-like distributed real-time messaging application with WebSocket chat, Spring Security JWT authentication, Kafka asynchronous event streaming, and Redis presence caching | Java, Spring Boot, Kafka, Redis, PostgreSQL, Docker | 🔗 [GitHub](https://github.com/satyamk001-tech/Samvaad) |
-| 💰 **PennyLog** | Full-stack personal finance and expense tracking management application to monitor cash flow, budgeting, and spending analytics | Java, Spring Boot, SQL, REST APIs | 🔗 [GitHub](https://github.com/satyamk001-tech/pennylog) |
-| 🚗 **Parking Finder** | Interactive web application to locate and reserve available parking spots using geospatial mapping and real-time availability updates | Python, Flask, Leaflet, OpenStreetMap | 🔗 [GitHub](https://github.com/satyamk001-tech/parking-finder) |
+| ⚡ **DataFlow** | Enterprise-grade real-time distributed data pipeline & analytics platform with MinIO S3 lake, Spark batch/streaming, Snowflake DWH, dbt star schema, pgvector RAG, and secure Text-to-SQL | Java 21, Spring Boot, Apache Spark, Kafka, Snowflake, dbt, PostgreSQL, React, Docker | 🔗 [GitHub](https://github.com/satyamk001-tech/realtime-data-pipeline) • 🟢 `Active` |
+| 🖥️ **Eran OS** | Independent hardware-aware x86 operating system built from scratch with a 2D graphical desktop, bootloader, kernel, memory management, TCP/IP networking, retro gaming, and an embedded offline AI assistant | C, x86 Assembly (NASM), QEMU | 🔗 [GitHub](https://github.com/satyamk001-tech/Eran-OS) • 🚀 `Ongoing` |
+| 💬 **Samvaad** | Sovereign real-time messaging & WebRTC calling platform with STOMP WebSockets, Spring Security JWT, Kafka event streaming, Redis presence caching, E2EE DigiLocker vault, and Bhashini Indic AI translation | Java 25, Spring Boot, React, TypeScript, Kafka, Redis, PostgreSQL, Docker | 🔗 [GitHub](https://github.com/satyamk001-tech/Samvaad) • 🌍 [Live](https://samvaad-wheat.vercel.app) |
+| ⚙️ **SUTRA** | Distributed DAG workflow orchestration backend for defining, claiming, and executing multi-step tasks across concurrent worker instances with transactional PostgreSQL guarantees and automatic crash recovery | Java 21, Spring Boot, Maven, PostgreSQL | 🔗 [GitHub](https://github.com/satyamk001-tech/Sutra) |
+| 🩺 **SwasthSathi** | Offline-first clinical family health management and emergency triage PWA tailored for Indian households with local IndexedDB persistence | React 18, TypeScript, Vite, Tailwind CSS, IndexedDB | 🔗 [GitHub](https://github.com/satyamk001-tech/SwasthSathi) |
+| 🚨 **ReliefIQ** | Smart disaster relief coordination and volunteer management Android application with live geospatial mapping and rapid emergency response tracking | Kotlin, Jetpack Compose, Android SDK, Coroutines | 🔗 [GitHub](https://github.com/satyamk001-tech/ReliefIQ) |
 
 </div>
 
